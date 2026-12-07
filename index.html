@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LENA HYUN — Fine Art &amp; Wearable Object Portfolio</title>
+  <title>LENA HYUN — Official Portfolio Hub</title>
   <meta
     name="description"
-    content="Portfolio of Lena Hyun (Jisun Hyun) — Fine Art, Illustration, and Wearable Object / Jewelry Design Archive."
+    content="Official website of Lena Hyun (Jisun Hyun) — Jewelry & Object Designer, Bilingual English Educator, and Fine Artist."
   />
-  <meta property="og:title" content="LENA HYUN — Fine Art &amp; Wearable Object Portfolio" />
+  <meta property="og:title" content="LENA HYUN — Official Portfolio Hub" />
   <meta
     property="og:description"
-    content="Curated archive of technical illustrations, material studies, and jewelry collections by Lena Hyun."
+    content="Explore Lena Hyun's specialized portfolios in Jewelry Design and English Education."
   />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/works/DO-E2-092515_Deep_Ocean.jpg" />
+  <meta property="og:image" content="jewelry/assets/works/DO-E2-092515_Deep_Ocean.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,275 +22,172 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="hub.css" />
 </head>
 <body>
-  <a class="skip-link" href="#archive" data-i18n="skipToWorks">작품 아카이브로 바로가기</a>
-
-  <header class="site-header" id="top">
+  <header class="hub-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Lena Hyun Home">
         <span class="brand-name">LENA HYUN</span>
-        <span class="brand-sub" data-i18n="brandSub">FINE ART &amp; OBJECT ATELIER</span>
+        <span class="brand-sub" data-i18n="brandSub">ARTIST · DESIGNER · EDUCATOR</span>
       </a>
 
-      <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="#featured" data-i18n="navFeatured">대표작</a>
-        <a href="#collections" data-i18n="navCollections">컬렉션</a>
-        <a href="#archive" data-i18n="navArchive">아카이브</a>
-        <a href="#practice" data-i18n="navPractice">작가 소개 &amp; CV</a>
-        <a href="#contact" data-i18n="navContact">문의</a>
+      <nav class="hub-nav" aria-label="Portfolio Directory">
+        <a href="./jewelry/" data-i18n="navJewelry">주얼리 디자인</a>
+        <a href="./english-teacher/" data-i18n="navTeacher">영어교사</a>
+        <a href="#about" data-i18n="navAbout">소개</a>
+        <a href="#contact" data-i18n="navContact">연락처</a>
       </nav>
 
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language Switcher">
-          <button type="button" class="lang-btn is-active" data-lang="ko">KR</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
-        </div>
-        <button
-          type="button"
-          class="menu-toggle"
-          id="menuToggle"
-          aria-expanded="false"
-          aria-controls="mobileMenu"
-          aria-label="Toggle Menu"
-        >
-          <span></span>
-          <span></span>
-        </button>
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn is-active" data-lang="ko">KR</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
       </div>
-    </div>
-
-    <div class="mobile-menu" id="mobileMenu" hidden>
-      <a href="#featured" data-i18n="navFeatured">대표작</a>
-      <a href="#collections" data-i18n="navCollections">컬렉션</a>
-      <a href="#archive" data-i18n="navArchive">아카이브</a>
-      <a href="#practice" data-i18n="navPractice">작가 소개 &amp; CV</a>
-      <a href="#contact" data-i18n="navContact">문의</a>
     </div>
   </header>
 
   <main>
-    <!-- Hero / Featured Work -->
-    <section class="hero" id="featured">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow" data-i18n="heroEyebrow">RINGLING B.F.A. · NEW YORK ATELIER ARCHIVE</p>
-          <h1 class="hero-title" data-i18n="heroTitle">
-            조형적 드로잉과 물성으로 빚어낸<br />
-            <em>웨어러블 오브제와 파인 아트 아카이브</em>
-          </h1>
-          <p class="hero-desc" data-i18n="heroDesc">
-            Ringling College of Art and Design에서 일러스트레이션과 사진을 전공한 작가 현지선(Lena Hyun)의
-            포트폴리오 아카이브입니다. 자유로운 핸드 드로잉과 정밀한 3D·테크니컬 도면, 천연 원석과 금속의
-            질감 대비를 통해 신체 위에서 완성되는 조각적 오브제를 탐구합니다.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#archive" class="btn btn-primary" data-i18n="heroCtaArchive">전체 아카이브 보기 (23)</a>
-            <button type="button" class="btn btn-secondary" id="openFeaturedBtn" data-i18n="heroCtaFeatured">
-              대표 도판 크게 보기
-            </button>
-          </div>
-
-          <dl class="hero-stats">
-            <div>
-              <dt data-i18n="statWorksLabel">아카이브 도판</dt>
-              <dd>23 Plates</dd>
-            </div>
-            <div>
-              <dt data-i18n="statSeriesLabel">시리즈</dt>
-              <dd>6 Collections</dd>
-            </div>
-            <div>
-              <dt data-i18n="statBackgroundLabel">학위·기반</dt>
-              <dd>B.F.A. Illustration · NY / KR</dd>
-            </div>
-          </dl>
-        </div>
-
-        <figure class="featured-plate" id="featuredPlateTrigger" tabindex="0" role="button" aria-label="Open Deep Ocean Earring DO-E2-092515">
-          <div class="plate-frame">
-            <img
-              src="assets/works/DO-E2-092515_Deep_Ocean.jpg"
-              alt="DO-E2-092515 Deep Ocean Earring technical illustration and material study by Lena Hyun"
-            />
-            <span class="plate-zoom-hint" data-i18n="zoomHint">클릭하여 고해상도 확대</span>
-          </div>
-          <figcaption class="plate-placard">
-            <div class="placard-top">
-              <span class="mono-code">DO-E2-092515</span>
-              <span class="placard-series">Deep Ocean · SS16</span>
-            </div>
-            <h2 class="placard-title" data-i18n="featuredTitle">Deep Ocean — Abalone &amp; Pearl Drop Earring</h2>
-            <p class="placard-meta" data-i18n="featuredMeta">
-              Worn Gold Brass, Abalone Sheet (13×19mm), Freshwater Pearl, Paorosa Wood, Clear Glass · 09.25.2015
-            </p>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Curated Collections Overview -->
-    <section class="collections-section" id="collections">
+    <section class="hub-hero">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-i18n="collectionsEyebrow">CURATED SERIES</p>
-            <h2 class="section-title" data-i18n="collectionsTitle">시즌 및 테마별 컬렉션</h2>
-          </div>
-          <p class="section-note" data-i18n="collectionsNote">
-            카드를 선택하면 아래 아카이브에서 해당 시리즈의 모든 도판과 무드보드를 모아볼 수 있습니다.
-          </p>
-        </div>
-
-        <div class="collections-grid" id="collectionsGrid"></div>
-      </div>
-    </section>
-
-    <!-- Full Works Archive -->
-    <section class="archive-section" id="archive">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-i18n="archiveEyebrow">CATALOGUE RAISONNÉ</p>
-            <h2 class="section-title" data-i18n="archiveTitle">작품 및 디자인 도판 아카이브</h2>
-          </div>
-          <p class="archive-counter" id="archiveCounter"></p>
-        </div>
-
-        <div class="filter-toolbar" aria-label="Archive Filters">
-          <div class="filter-pills" id="collectionFilters" role="tablist" aria-label="Filter by collection"></div>
-          <div class="filter-subrow">
-            <div class="type-pills" id="typeFilters" role="group" aria-label="Filter by format"></div>
-            <label class="search-box">
-              <span class="sr-only" data-i18n="searchLabel">작품 코드, 재료 또는 제목 검색</span>
-              <input
-                type="search"
-                id="searchInput"
-                placeholder="코드, 소재, 시리즈 검색 (예: Abalone, Pearl, Brass)"
-                data-i18n-placeholder="searchPlaceholder"
-              />
-            </label>
-          </div>
-        </div>
-
-        <div class="works-grid" id="worksGrid"></div>
-        <p class="empty-state" id="emptyState" hidden data-i18n="emptyState">
-          선택한 조건에 일치하는 작품이 없습니다. 필터를 초기화해 보세요.
+        <p class="eyebrow" data-i18n="heroEyebrow">JISUN (LENA) HYUN · RINGLING B.F.A. · US &amp; KOREA</p>
+        <h1 class="hub-title" data-i18n="heroTitle">
+          조형 예술의 감각과 따뜻한 배움의 언어를 잇는<br />
+          <em>현지선(Lena Hyun)의 포트폴리오 허브</em>
+        </h1>
+        <p class="hub-lead" data-i18n="heroLead">
+          미국 Ringling College of Art and Design(B.F.A.) 졸업 후 뉴욕 패션 주얼리 수석 디자이너로 활동하고,
+          미국과 한국에서 아트 기반 이중언어 영어 교육을 이끌어 온 다학제적 작업과 교육 기록을 분야별 공간에 담았습니다.
         </p>
       </div>
     </section>
 
-    <!-- Artist Statement, Practice & CV -->
-    <section class="practice-section" id="practice">
-      <div class="container practice-grid">
-        <div class="practice-statement">
-          <p class="eyebrow" data-i18n="practiceEyebrow">ARTIST PRACTICE &amp; BACKGROUND</p>
-          <h2 class="section-title" data-i18n="practiceTitle">순수 회화적 감각에서 정밀한 조형 설계까지</h2>
-          <p class="statement-lead" data-i18n="statementLead">
-            미국 링링 예술디자인대학교(Ringling College of Art and Design)에서 일러스트레이션(B.F.A.)과
-            사진(Minor)을 전공하며 다져온 시각적 서사와 색채 감각은, 뉴욕 패션 주얼리 스튜디오의 수석
-            디자이너 및 프리랜서 아티스트 활동으로 이어졌습니다.
-          </p>
-          <p class="statement-body" data-i18n="statementBody">
-            아카이브의 각 도판은 단순한 제작 지시서가 아니라, 0.5mm 단위의 비례감과 전복 패각·담수 진주·
-            원석·원목·브라스 등 이질적 물성이 빛을 머금는 방식을 기록한 일종의 테크니컬 드로잉입니다.
-            파리·서울·뉴욕의 리서치를 바탕으로 콘셉트 무드보드부터 핸드 스케치, Rhino 3D 모델링,
-            실물 프로토타입까지 일관된 조형 언어를 구축해 왔습니다.
-          </p>
-
-          <div class="mediums-block">
-            <h3 class="sub-heading" data-i18n="mediumsHeading">매체 및 작업 도구</h3>
-            <ul class="tag-list">
-              <li>Fine Illustration &amp; Freehand Sketching</li>
-              <li>Photography &amp; Visual Direction</li>
-              <li>Adobe Illustrator / Photoshop / XD</li>
-              <li>Rhino 3D CAD</li>
-              <li>Casting Brass &amp; Mixed Natural Stones</li>
-              <li>Color &amp; Material Curation</li>
-            </ul>
+    <section class="portals-section" aria-label="Portfolio Spaces">
+      <div class="container portals-grid">
+        <!-- Portal 01: Jewelry -->
+        <article class="portal-card portal-jewelry">
+          <div class="portal-visual">
+            <span class="portal-index">01 / JEWELRY</span>
+            <a href="./jewelry/" class="portal-img-link" aria-label="Open Jewelry Portfolio">
+              <img
+                src="jewelry/assets/works/DO-E2-092515_Deep_Ocean.jpg"
+                alt="DO-E2-092515 Deep Ocean Earring technical spec plate by Lena Hyun"
+              />
+            </a>
           </div>
+          <div class="portal-body">
+            <p class="portal-path">/jewelry/</p>
+            <h2 class="portal-title" data-i18n="jewelryCardTitle">주얼리 &amp; 오브제 디자인 포트폴리오</h2>
+            <p class="portal-desc" data-i18n="jewelryCardDesc">
+              뉴욕 스튜디오 수석·시니어 디자이너 경력을 바탕으로 완성한 6개 시즌 컬렉션과 23점의 정밀 테크니컬 도판 및 컬러·무드보드 아카이브입니다.
+            </p>
+            <ul class="portal-highlights">
+              <li data-i18n="jewelryItem1">6개 테마 시리즈 (Deep Ocean, Elevated Iconic Metal 등)</li>
+              <li data-i18n="jewelryItem2">23점의 고해상도 스펙 도판 &amp; 2× 확대 뷰어</li>
+              <li data-i18n="jewelryItem3">뉴욕 Idea. Design. Concepts &amp; Sunflower Jewelry 경력</li>
+            </ul>
+            <a class="portal-cta btn-dark" href="./jewelry/" data-i18n="jewelryCta">
+              주얼리 포트폴리오 들어가기 →
+            </a>
+          </div>
+        </article>
+
+        <!-- Portal 02: English Teacher -->
+        <article class="portal-card portal-teacher">
+          <div class="portal-visual teacher-visual-card">
+            <span class="portal-index">02 / EDUCATION</span>
+            <a href="./english-teacher/" class="teacher-preview" aria-label="Open English Teacher Portfolio">
+              <div class="preview-sheet">
+                <span class="preview-tag">BILINGUAL ART-INTEGRATED ESL</span>
+                <h3 data-i18n="teacherPreviewHeading">Storytelling, Creativity &amp; Confident Communication</h3>
+                <div class="preview-pillars">
+                  <span>Ages 5–10 ESL</span>
+                  <span>Art &amp; Craft Curriculum</span>
+                  <span>Interactive EdTech</span>
+                  <span>EN / KR Parent Care</span>
+                </div>
+                <div class="preview-quote" data-i18n="teacherPreviewQuote">
+                  “아이 한 명 한 명의 자존감과 호기심을 깨우는 다정하고 입체적인 영어 교실”
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="portal-body">
+            <p class="portal-path">/english-teacher/</p>
+            <h2 class="portal-title" data-i18n="teacherCardTitle">영어교사(English Educator) 포트폴리오</h2>
+            <p class="portal-desc" data-i18n="teacherCardDesc">
+              미국 유학 및 현지 생활 기반의 유창한 이중언어 역량과 미술 전공자의 창의적 시각 수업을 결합한 유치부·초등 영어 교육 포트폴리오입니다.
+            </p>
+            <ul class="portal-highlights">
+              <li data-i18n="teacherItem1">교육 철학 3대 원칙 및 연령별 맞춤 수업 모델</li>
+              <li data-i18n="teacherItem2">스토리텔링·아트 통합 영어·태블릿 에듀테크 활용</li>
+              <li data-i18n="teacherItem3">한국(용인 Atelier Kids) 및 미국(펜실베이니아) 교육 경력</li>
+            </ul>
+            <a class="portal-cta btn-sage" href="./english-teacher/" data-i18n="teacherCta">
+              영어교사 포트폴리오 들어가기 →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cross-Disciplinary Foundation & Future Directories -->
+    <section class="foundation-section" id="about">
+      <div class="container foundation-grid">
+        <div>
+          <p class="eyebrow" data-i18n="aboutEyebrow">INTERDISCIPLINARY FOUNDATION</p>
+          <h2 class="section-title" data-i18n="aboutTitle">하나의 뿌리에서 확장되는 예술과 교육</h2>
+          <p class="foundation-copy" data-i18n="aboutCopy">
+            Ringling College of Art and Design에서 일러스트레이션과 사진을 전공하며 길러온 관찰력과 색채 감각은
+            주얼리 스튜디오에서는 섬세한 조형 설계로, 교실에서는 아이들의 눈높이에 맞춘 시각적 스토리텔링과
+            창의 융합 수업으로 이어집니다. 본 사이트는 앞으로 파인 아트·일러스트레이션 등 새로운 하위 아카이브가
+            언제든 추가될 수 있도록 모듈형 디렉터리 구조로 설계되었습니다.
+          </p>
         </div>
 
-        <div class="cv-column">
-          <div class="cv-card">
-            <h3 class="sub-heading" data-i18n="cvExperienceHeading">주요 경력</h3>
-            <ul class="timeline">
-              <li>
-                <span class="timeline-year">2022 – 2023</span>
-                <div>
-                  <strong>Kindergarten English Homeroom Teacher</strong>
-                  <p data-i18n="expAtelier">Atelier Kids School · 용인시 · 연령별 맞춤형 아트·언어 커리큘럼 기획 및 운영</p>
-                </div>
-              </li>
-              <li>
-                <span class="timeline-year">2018 – 2020</span>
-                <div>
-                  <strong>Freelance Designer</strong>
-                  <p data-i18n="expFreelance">Abuba Baby / j.oy design / New View Gifts · PA · 제품 사진 촬영·리터칭, 로고·브로슈어·도판 설계</p>
-                </div>
-              </li>
-              <li>
-                <span class="timeline-year">2015 – 2016</span>
-                <div>
-                  <strong>Senior Fashion Jewelry Designer &amp; Product Developer</strong>
-                  <p data-i18n="expSunflower">Sunflower Jewelry, Inc. · New York, NY · 인하우스 주얼리 컬렉션 디자인 및 테크니컬 스펙 총괄</p>
-                </div>
-              </li>
-              <li>
-                <span class="timeline-year">2005 – 2010</span>
-                <div>
-                  <strong>Fashion Jewelry Head Designer</strong>
-                  <p data-i18n="expHead">Idea. Design. Concepts, Inc. / Lee Mode International · New York, NY · 파리·한국·미국 트렌드 리서치 및 시즌 라인 총괄</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="cv-card">
-            <h3 class="sub-heading" data-i18n="cvEducationHeading">학력</h3>
-            <ul class="timeline">
-              <li>
-                <span class="timeline-year">2000 – 2004</span>
-                <div>
-                  <strong>Ringling College of Art and Design</strong>
-                  <p data-i18n="eduRingling">B.F.A. in Illustration · Minor in Photography · Sarasota, FL</p>
-                </div>
-              </li>
-              <li>
-                <span class="timeline-year">2025</span>
-                <div>
-                  <strong>Montgomery County Community College</strong>
-                  <p data-i18n="eduMccc">A.A.S. in Radiography (GPA 3.67) · Blue Bell, PA</p>
-                </div>
-              </li>
-            </ul>
-          </div>
+        <div class="directory-box">
+          <h3 class="sub-heading" data-i18n="dirHeading">사이트 디렉터리 구조</h3>
+          <ul class="dir-list">
+            <li>
+              <a href="./">
+                <span class="mono">/</span>
+                <span data-i18n="dirRoot">메인 포트폴리오 허브 (현재 페이지)</span>
+              </a>
+            </li>
+            <li>
+              <a href="./jewelry/">
+                <span class="mono">/jewelry/</span>
+                <span data-i18n="dirJewelry">주얼리 &amp; 웨어러블 오브제 아카이브 (23 Plates)</span>
+              </a>
+            </li>
+            <li>
+              <a href="./english-teacher/">
+                <span class="mono">/english-teacher/</span>
+                <span data-i18n="dirTeacher">영어교사 교육 철학·커리큘럼·이력 포트폴리오</span>
+              </a>
+            </li>
+            <li class="dir-upcoming">
+              <div>
+                <span class="mono">/fine-art/</span>
+                <span data-i18n="dirFineArt">파인 아트 &amp; 일러스트레이션 (확장 예정 공간)</span>
+              </div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact-section" id="contact">
+    <section class="contact-band" id="contact">
       <div class="container contact-inner">
         <div>
-          <p class="eyebrow" data-i18n="contactEyebrow">INQUIRIES &amp; COLLABORATION</p>
-          <h2 class="section-title" data-i18n="contactTitle">전시, 커미션 및 디자인 협업 문의</h2>
-          <p class="contact-desc" data-i18n="contactDesc">
-            파인 아트 작업, 주얼리·오브제 디자인 디렉팅, 일러스트레이션 협업에 관한 문의를 환영합니다.
-            한국어와 영어 모두 원활히 소통 가능합니다.
-          </p>
+          <p class="eyebrow" data-i18n="contactEyebrow">DIRECT CONTACT</p>
+          <h2 class="section-title" data-i18n="contactTitle">채용, 강의 및 디자인 협업 문의</h2>
         </div>
-
-        <div class="contact-actions">
-          <a class="contact-email" href="mailto:hayanee82@gmail.com">hayanee82@gmail.com</a>
-          <div class="contact-buttons">
-            <button type="button" class="btn btn-primary" id="copyEmailBtn" data-i18n="copyEmailBtn">
-              이메일 복사
-            </button>
+        <div class="contact-links">
+          <a class="email-link" href="mailto:hayanee82@gmail.com">hayanee82@gmail.com</a>
+          <div class="contact-btns">
+            <button type="button" class="btn-outline" id="copyEmailBtn" data-i18n="copyBtn">이메일 복사</button>
             <a
-              class="btn btn-secondary"
+              class="btn-outline"
               href="https://www.linkedin.com/in/jhyun12/"
               target="_blank"
               rel="noopener noreferrer"
@@ -298,53 +195,22 @@
               LinkedIn ↗
             </a>
           </div>
-          <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+          <p class="copy-msg" id="copyMsg" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="hub-footer">
     <div class="container footer-inner">
-      <p>© <span id="currentYear"></span> Lena Hyun (Jisun Hyun). All rights reserved.</p>
-      <a href="#top" class="back-top" data-i18n="backToTop">맨 위로 ↑</a>
+      <p>© <span id="year"></span> Lena Hyun (Jisun Hyun). All rights reserved.</p>
+      <div class="footer-nav">
+        <a href="./jewelry/" data-i18n="navJewelry">주얼리 디자인</a>
+        <a href="./english-teacher/" data-i18n="navTeacher">영어교사</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Museum Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
-    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
-    <div class="lightbox-dialog">
-      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close modal">×</button>
-
-      <div class="lightbox-stage" id="lightboxStage">
-        <img id="lightboxImg" src="" alt="" />
-        <button type="button" class="zoom-toggle" id="zoomToggle" aria-pressed="false" data-i18n="zoomBtn">
-          2× 확대
-        </button>
-      </div>
-
-      <aside class="lightbox-panel">
-        <div class="lightbox-meta-top">
-          <span class="mono-code" id="lightboxCode"></span>
-          <span class="lightbox-badge" id="lightboxFormat"></span>
-        </div>
-        <h2 class="lightbox-title" id="lightboxTitle"></h2>
-        <p class="lightbox-collection" id="lightboxCollection"></p>
-        <p class="lightbox-desc" id="lightboxDesc"></p>
-
-        <dl class="spec-list" id="lightboxSpecs"></dl>
-
-        <div class="lightbox-nav">
-          <button type="button" class="btn btn-secondary" id="prevWorkBtn" data-i18n="prevWork">← 이전</button>
-          <span class="lightbox-index" id="lightboxIndex"></span>
-          <button type="button" class="btn btn-secondary" id="nextWorkBtn" data-i18n="nextWork">다음 →</button>
-        </div>
-      </aside>
-    </div>
-  </div>
-
-  <script src="works-data.js"></script>
-  <script src="app.js"></script>
+  <script src="hub.js"></script>
 </body>
 </html>

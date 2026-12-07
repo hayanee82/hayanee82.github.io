@@ -2,7 +2,9 @@
   const I18N = {
     ko: {
       skipToWorks: "작품 아카이브로 바로가기",
-      brandSub: "FINE ART & OBJECT ATELIER",
+      brandSub: "JEWELRY & OBJECT DESIGN",
+      navHome: "← 메인 홈",
+      navTeacherSwitch: "영어교사 포트폴리오 →",
       navFeatured: "대표작",
       navCollections: "컬렉션",
       navArchive: "아카이브",
@@ -67,7 +69,9 @@
     },
     en: {
       skipToWorks: "Skip to archive",
-      brandSub: "FINE ART & OBJECT ATELIER",
+      brandSub: "JEWELRY & OBJECT DESIGN",
+      navHome: "← Main Hub",
+      navTeacherSwitch: "English Teacher Portfolio →",
       navFeatured: "Featured",
       navCollections: "Collections",
       navArchive: "Archive",

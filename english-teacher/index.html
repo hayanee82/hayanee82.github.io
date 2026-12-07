@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LENA HYUN — English Educator Portfolio</title>
+  <meta
+    name="description"
+    content="English Teacher Portfolio of Lena Hyun (Jisun Hyun) — Bilingual Early Childhood & Elementary English Educator with a B.F.A. from Ringling College of Art and Design."
+  />
+  <meta property="og:title" content="LENA HYUN — English Educator Portfolio" />
+  <meta
+    property="og:description"
+    content="Art-integrated ESL, Kindergarten Homeroom teaching philosophy, curriculum modules, and US/Korea teaching experience."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Lena Hyun Main Home">
+        <span class="brand-name">LENA HYUN</span>
+        <span class="brand-sub" data-i18n="brandSub">ENGLISH EDUCATOR PORTFOLIO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Educator Navigation">
+        <a href="../" class="nav-hub-link" data-i18n="navHome">← 메인 홈</a>
+        <a href="#philosophy" data-i18n="navPhilosophy">교육 철학</a>
+        <a href="#curriculum" data-i18n="navCurriculum">수업 모듈</a>
+        <a href="#classroom" data-i18n="navClassroom">담임·학부모 소통</a>
+        <a href="#experience" data-i18n="navExperience">경력 &amp; 학력</a>
+        <a href="#contact" data-i18n="navContact">문의</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang="ko">KR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Toggle Menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="../" data-i18n="navHome">← 메인 홈</a>
+      <a href="#philosophy" data-i18n="navPhilosophy">교육 철학</a>
+      <a href="#curriculum" data-i18n="navCurriculum">수업 모듈</a>
+      <a href="#classroom" data-i18n="navClassroom">담임·학부모 소통</a>
+      <a href="#experience" data-i18n="navExperience">경력 &amp; 학력</a>
+      <a href="#contact" data-i18n="navContact">문의</a>
+      <a href="../jewelry/" data-i18n="navJewelrySwitch">주얼리 포트폴리오 →</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">BILINGUAL ENGLISH EDUCATOR · US &amp; KOREA</p>
+          <h1 class="hero-title" data-i18n="heroTitle">
+            아이의 자존감과 호기심을 깨우는<br />
+            <em>아트 융합 이중언어 영어 교실</em>
+          </h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            미국 예술대학(Ringling College of Art and Design, B.F.A.) 졸업 및 다년간의 미국 현지 거주·교육 경험을 바탕으로,
+            유아·초등 학습자가 영어를 두려움 없는 자기표현의 언어로 받아들이도록 이끄는 영어교사 현지선(Lena Hyun)입니다.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#curriculum" class="btn btn-primary" data-i18n="ctaCurriculum">수업 모듈 살펴보기</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="ctaContact">채용·인터뷰 문의</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Educator Snapshot">
+          <div class="profile-badge" data-i18n="snapshotBadge">EDUCATOR PROFILE</div>
+          <h2 class="profile-name">Lena Hyun (현지선)</h2>
+          <p class="profile-role" data-i18n="snapshotRole">
+            Kindergarten &amp; Early Elementary English Homeroom / Art-Integrated ESL Teacher
+          </p>
+
+          <dl class="profile-facts">
+            <div>
+              <dt data-i18n="factLangLabel">사용 언어</dt>
+              <dd data-i18n="factLangVal">영어 · 한국어 완벽 구사 (Bilingual EN / KR)</dd>
+            </div>
+            <div>
+              <dt data-i18n="factAgesLabel">주력 연령 및 과정</dt>
+              <dd data-i18n="factAgesVal">5–7세 영어유치부 담임 · 초등 저학년 스피킹 &amp; 리터러시</dd>
+            </div>
+            <div>
+              <dt data-i18n="factEduLabel">학위 배경</dt>
+              <dd data-i18n="factEduVal">Ringling College of Art and Design (B.F.A. Illustration)</dd>
+            </div>
+            <div>
+              <dt data-i18n="factRegionsLabel">교육 현장 경험</dt>
+              <dd data-i18n="factRegionsVal">경기도 용인 (Atelier Kids School) · 미국 펜실베이니아 (YS Academy)</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3 Core Pillars of Teaching Philosophy -->
+    <section class="philosophy-section" id="philosophy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="philEyebrow">TEACHING PHILOSOPHY</p>
+            <h2 class="section-title" data-i18n="philTitle">교실을 이끄는 세 가지 교육 원칙</h2>
+          </div>
+          <p class="section-note" data-i18n="philNote">
+            첫 유치부 수업을 시작한 날부터 지켜온 세 가지 약속—개별 성장, 자존감, 그리고 시대에 맞는 흥미로운 배움입니다.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3 data-i18n="pillar1Title">학습 성향에 맞춘 개별 잠재력 극대화</h3>
+            <p data-i18n="pillar1Desc">
+              시각·청각·신체 활동 등 아이마다 다른 배움의 속도와 감각을 세심하게 관찰하여 수업 방식을 유연하게 조율합니다.
+              5–7세 발달 단계에 맞춘 단계별 성취 경험을 통해 스스로 해내는 힘을 길러줍니다.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3 data-i18n="pillar2Title">자존감을 세우는 포용적·긍정적 상호작용</h3>
+            <p data-i18n="pillar2Desc">
+              실수를 두려워하지 않고 영어로 생각을 말할 수 있는 따뜻하고 활기찬 교실 문화를 만듭니다.
+              모든 아이가 존중받는 환경 속에서 바른 사회성과 긍정적인 또래 관계를 형성하도록 돕습니다.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3 data-i18n="pillar3Title">아트·스토리텔링과 에듀테크의 균형</h3>
+            <p data-i18n="pillar3Desc">
+              일러스트레이션 전공자의 강점을 살린 드로잉·크래프트·스토리북 수업과 인터랙티브 태블릿·스마트 미디어 학습을
+              조화롭게 결합하여 아이들의 집중력과 호기심을 자연스럽게 끌어올립니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Curriculum Modules -->
+    <section class="curriculum-section" id="curriculum">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="currEyebrow">CLASSROOM MODULES</p>
+            <h2 class="section-title" data-i18n="currTitle">연령·영역별 수업 설계 모듈</h2>
+          </div>
+          <p class="section-note" data-i18n="currNote">
+            탭을 선택해 실제 교실에서 운영하는 영역별 수업 구성과 활동 목표를 확인해 보세요.
+          </p>
+        </div>
+
+        <div class="module-tabs" id="moduleTabs" role="tablist" aria-label="Curriculum Modules"></div>
+        <div class="module-panel" id="modulePanel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- Homeroom Care & Parent Communication -->
+    <section class="classroom-section" id="classroom">
+      <div class="container classroom-grid">
+        <div>
+          <p class="eyebrow" data-i18n="careEyebrow">HOMEROOM &amp; PARENT PARTNERSHIP</p>
+          <h2 class="section-title" data-i18n="careTitle">담임 교사로서의 세심한 돌봄과 소통</h2>
+          <p class="care-lead" data-i18n="careLead">
+            원어민 수준의 영어 지도력과 한국 학부모님과의 깊이 있는 모국어 상담이 모두 가능한 이중언어 담임 교사로서,
+            가정과 원을 든든하게 연결합니다.
+          </p>
+
+          <ul class="care-list">
+            <li>
+              <strong data-i18n="care1Title">체계적인 학업·발달 리포트 및 학부모 상담</strong>
+              <span data-i18n="care1Desc">
+                아이의 언어 성취도뿐 아니라 정서·신체 컨디션, 교우 관계를 세심히 기록하고 학부모님께 전문적이고 따뜻한 피드백을 제공합니다.
+              </span>
+            </li>
+            <li>
+              <strong data-i18n="care2Title">안전하고 위생적인 일과 루틴 관리</strong>
+              <span data-i18n="care2Desc">
+                등·하원 및 교실 이동, 태블릿 기기 위생 관리, 바른 식습관과 예절 지도까지 유아 안전을 최우선으로 둔 안정적인 일과를 운영합니다.
+              </span>
+            </li>
+            <li>
+              <strong data-i18n="care3Title">동료 교사진과의 유연한 팀워크</strong>
+              <span data-i18n="care3Desc">
+                원내 원어민 교사 및 한국인 교사진 사이의 원활한 가교 역할을 수행하며, 행사·시각 교구 제작 등 창의적 협업을 주도합니다.
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="routine-card">
+          <h3 class="sub-heading" data-i18n="routineHeading">일일 영어 담임 수업 흐름 (예시)</h3>
+          <ol class="routine-steps">
+            <li>
+              <span class="routine-time">Warm-Up</span>
+              <div>
+                <strong data-i18n="r1Title">Morning Circle &amp; Song</strong>
+                <p data-i18n="r1Desc">감정·날씨 표현 인사와 유닛 송으로 활기차게 영어 귀 열기</p>
+              </div>
+            </li>
+            <li>
+              <span class="routine-time">Core Lesson</span>
+              <div>
+                <strong data-i18n="r2Title">Storybook &amp; Phonics Focus</strong>
+                <p data-i18n="r2Desc">시각 자료와 질문 기반 스토리 리딩, 핵심 음가·문장 패턴 연습</p>
+              </div>
+            </li>
+            <li>
+              <span class="routine-time">Hands-On</span>
+              <div>
+                <strong data-i18n="r3Title">Art Craft &amp; Interactive Tablet</strong>
+                <p data-i18n="r3Desc">드로잉·만들기 활동 또는 태블릿 터치 액티비티로 배운 어휘 체화</p>
+              </div>
+            </li>
+            <li>
+              <span class="routine-time">Wrap-Up</span>
+              <div>
+                <strong data-i18n="r4Title">Show &amp; Tell / Daily Reflection</strong>
+                <p data-i18n="r4Desc">자신의 작품을 영어로 짧게 발표하며 성취감과 자신감 강화</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="experience-section" id="experience">
+      <div class="container exp-grid">
+        <div class="cv-box">
+          <h2 class="sub-heading" data-i18n="expHeading">교육 및 주요 경력</h2>
+          <ul class="timeline">
+            <li>
+              <span class="t-year">2022 – 2023</span>
+              <div>
+                <strong>Kindergarten English Homeroom Teacher</strong>
+                <span class="t-org">Atelier Kids School · 경기도 용인시</span>
+                <p data-i18n="cvAtelier">
+                  5–7세 원아 대상 학습 성향별 영어 교육 프로그램 기획·운영, 신체·사회성 발달에 맞춘 교실 환경 조성 및 정기 학부모 상담·리포트 작성.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="t-year">2017 – 2018</span>
+              <div>
+                <strong>Academy Sub Teacher</strong>
+                <span class="t-org">YS Academy · Horsham, PA, USA</span>
+                <p data-i18n="cvYs">
+                  스토리텔링·게임·드로잉을 활용한 아동 지적 자극 및 연령별 사회성·긍정적 생활 습관 지도, 안전하고 쾌적한 학습 환경 유지.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="t-year">2017</span>
+              <div>
+                <strong>Language &amp; Culture Teacher</strong>
+                <span class="t-org">Yuong – Sang Korean School · Horsham, PA, USA</span>
+                <p data-i18n="cvKorean">
+                  읽기·쓰기·말하기 통합 언어 수업 진행 및 놀이·공예·옛이야기 기반 문화 체험 액티비티 기획.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="t-year">2005 – 2020</span>
+              <div>
+                <strong>Head / Senior Designer &amp; Visual Director</strong>
+                <span class="t-org">New York, NY &amp; North Wales, PA, USA</span>
+                <p data-i18n="cvDesign">
+                  뉴욕 디자인 스튜디오 수석·시니어 디자이너 및 프리랜서 시각 디자이너 활동 — 교실 내 시각 교구·아트 커리큘럼의 탄탄한 실무 기반.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="edu-column">
+          <div class="cv-box">
+            <h2 class="sub-heading" data-i18n="eduHeading">학력 (미국 학위)</h2>
+            <ul class="timeline">
+              <li>
+                <span class="t-year">2000 – 2004</span>
+                <div>
+                  <strong>Ringling College of Art and Design</strong>
+                  <span class="t-org">Sarasota, FL, USA</span>
+                  <p data-i18n="eduRingling">B.F.A. in Illustration · Minor in Photography</p>
+                </div>
+              </li>
+              <li>
+                <span class="t-year">2025</span>
+                <div>
+                  <strong>Montgomery County Community College</strong>
+                  <span class="t-org">Blue Bell, PA, USA</span>
+                  <p data-i18n="eduMccc">A.A.S. in Radiography (GPA 3.67)</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cv-box">
+            <h2 class="sub-heading" data-i18n="skillsHeading">핵심 교육 역량</h2>
+            <div class="skill-chips">
+              <span data-i18n="sk1">Bilingual ESL (EN/KR)</span>
+              <span data-i18n="sk2">Kindergarten Homeroom</span>
+              <span data-i18n="sk3">Storytelling &amp; Phonics</span>
+              <span data-i18n="sk4">Art &amp; Craft Curriculum</span>
+              <span data-i18n="sk5">Parent Progress Reports</span>
+              <span data-i18n="sk6">Interactive Tablet EdTech</span>
+              <span data-i18n="sk7">Visual Aid Design (Illustrator/PS)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-card">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">TEACHING INQUIRIES &amp; INTERVIEWS</p>
+          <h2 class="section-title" data-i18n="contactTitle">영어 교육기관 채용 및 수업 문의</h2>
+          <p class="contact-desc" data-i18n="contactDesc">
+            영어유치부 담임, 아트 융합 영어 수업, 초등 스피킹·스토리텔링 클래스 관련 인터뷰 및 문의를 환영합니다.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a class="contact-email" href="mailto:hayanee82@gmail.com">hayanee82@gmail.com</a>
+          <div class="contact-btns">
+            <button type="button" class="btn btn-primary" id="copyEmailBtn" data-i18n="copyEmailBtn">
+              이메일 복사
+            </button>
+            <a
+              class="btn btn-secondary"
+              href="https://www.linkedin.com/in/jhyun12/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+          <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> Lena Hyun (Jisun Hyun). All rights reserved.</p>
+      <div class="footer-links">
+        <a href="../" data-i18n="footerHub">메인 허브</a>
+        <a href="../jewelry/" data-i18n="footerJewelry">주얼리 포트폴리오</a>
+        <a href="#top" data-i18n="backToTop">맨 위로 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
